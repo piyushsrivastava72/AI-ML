@@ -61,19 +61,6 @@ project-folder/
     ├─ confusion_matrices.json
     ├─ classification_reports.json
 ```
-
-## How to run locally (BITS Lab / local)
-1. Install dependencies:
-   ```
-   pip install -r requirements.txt
-   ```
-2. Train and generate saved artifacts:
-   ```
-   python train_models.py
-   ```
-3. Run Streamlit:
-   ```
-   streamlit run app.py
    ```
 
 ## Streamlit App Features (as per assignment)
